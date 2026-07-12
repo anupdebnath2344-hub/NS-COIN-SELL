@@ -1,0 +1,6 @@
+{
+  "name": "NS Coin Sell",
+  "description": "Premium Full Stack Web Application to sell NS Coins safely with payment processing, live coin rates, leaderboards, admin management, and AI assistant support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
